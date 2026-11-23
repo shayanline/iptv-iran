@@ -1,6 +1,6 @@
 # Channel catalogue
 
-This catalogue contains 199 channels in 13 categories. The playlist links are generated from the same published channel data.
+This catalogue contains 200 channels in 13 categories. The playlist links are generated from the same published channel data.
 
 <details>
 <summary><b>IRIB National Networks</b> &nbsp; 23 channels</summary>
@@ -48,11 +48,11 @@ This catalogue contains 199 channels in 13 categories. The playlist links are ge
 | Dena | شبکه دنا | Kohgiluyeh & Boyer-Ahmad | 576p | Worldwide |
 | Eshragh | شبکه اشراق | Zanjan | 1080p | Worldwide |
 | Fars | شبکه فارس | Fars | 1080p | Worldwide |
-| Hamedan | شبکه همدان | Hamadan | 1080p | Worldwide |
+| Hamedan | شبکه همدان | Hamadan | 576p | Worldwide |
 | Hamoon | شبکه هامون | Sistan & Baluchestan | 1080p | Worldwide |
 | Ilam | شبکه ایلام | Ilam | 576p | Worldwide |
-| Isfahan | شبکه اصفهان | Isfahan | 1080p | Worldwide |
-| Jahanbin | شبکه جهان‌بین | Chaharmahal & Bakhtiari | 1080p | Worldwide |
+| Isfahan | شبکه اصفهان | Isfahan | 576p | Worldwide |
+| Jahanbin | شبکه جهان‌بین | Chaharmahal & Bakhtiari | 576p | Worldwide |
 | Kerman | شبکه کرمان | Kerman | 1080p | Worldwide |
 | Khalij-e Fars | شبکه خلیج فارس | Hormozgan | 576p | Worldwide |
 | Khavaran | شبکه خاوران | South Khorasan | 576p | Worldwide |
@@ -62,12 +62,12 @@ This catalogue contains 199 channels in 13 categories. The playlist links are ge
 | Kordestan | شبکه کردستان | Kurdistan | 576p | Worldwide |
 | Mahabad | شبکه مهاباد | Mahabad | 576p | Worldwide |
 | Makran | شبکه مکران | Sistan & Baluchestan | 1080p | Worldwide |
-| Noor | شبکه نور | Qom | 1080p | Worldwide |
+| Noor | شبکه نور | Qom | 576p | Worldwide |
 | Qazvin | شبکه قزوین | Qazvin | 576p | Worldwide |
 | Sabalan | شبکه سبلان | Ardabil | 576p | Worldwide |
 | Sabz | شبکه سبز | Golestan | 576p | Worldwide |
 | Sahand | شبکه سهند | East Azerbaijan | 1080p | Worldwide |
-| Semnan | شبکه سمنان | Semnan | 1080p | Worldwide |
+| Semnan | شبکه سمنان | Semnan | 576p | Worldwide |
 | Tabarestan | شبکه تبرستان | Mazandaran | 576p | Worldwide |
 | West Azerbaijan | شبکه آذربایجان غربی | West Azerbaijan | 576p | Worldwide |
 | Yazd | شبکه تابان یزد | Yazd | 576p | Worldwide |
@@ -76,18 +76,19 @@ This catalogue contains 199 channels in 13 categories. The playlist links are ge
 </details>
 
 <details>
-<summary><b>IRIB International Services</b> &nbsp; 12 channels</summary>
+<summary><b>IRIB International Services</b> &nbsp; 13 channels</summary>
 
 | Channel | Persian name | Quality | Available |
 |:--|:--|:--|:--|
-| Al-Kawthar TV | شبکه الکوثر | 576p | Worldwide |
+| Al-Kawthar TV | شبکه الکوثر | 1080p | Worldwide |
 | HispanTV | هیسپان تی‌وی | 576p | Worldwide |
 | iFilm 2 | آی‌فیلم ۲ | 576p | Worldwide |
 | iFilm Arabic | آی‌فیلم عربی | 576p | Worldwide |
 | iFilm English | آی‌فیلم انگلیسی | 576p | Worldwide |
 | Iran Press | ایران پرس | 576p | Worldwide |
-| Palestine TV | شبکه فلسطین | 720p | Worldwide |
-| Press TV | پرس تی‌وی | 720p | Worldwide |
+| Palestine TV | شبکه فلسطین | 720p | Rechecking |
+| Press TV | پرس تی‌وی | 1080p | Worldwide |
+| Press TV French | پرس تی‌وی فرانسه | 1080p | Worldwide |
 | Sahar TV Azeri | سحر آذری | 576p | Iran only |
 | Sahar TV Balkan | سحر بالکان | 576p | Iran only |
 | Sahar TV Kurdish | سحر کردی | 576p | Iran only |
@@ -110,11 +111,11 @@ This catalogue contains 199 channels in 13 categories. The playlist links are ge
 | Novin TV | نوین | 720p | Worldwide |
 | Omid-e Iran | امید ایران | 480p | Worldwide |
 | Oxir TV | اکسیر | 576p | Worldwide |
-| Porchooneh TV | پرچونه | n/a | Rechecking |
+| Porchooneh TV | پرچونه | n/a | Worldwide |
 | Ravi TV | راوی | 720p | Worldwide |
 | Royal TV | رویال | 720p | Worldwide |
 | Tapesh Iran | تپش ایران | n/a | Rechecking |
-| Tapesh TV | تپش | 480p | Worldwide |
+| Tapesh TV | تپش | 1080p | Worldwide |
 | Tin TV | تین | 720p | Worldwide |
 | YourTime TV | یورتایم | 576p | Worldwide |
 
@@ -259,7 +260,7 @@ This catalogue contains 199 channels in 13 categories. The playlist links are ge
 | Asil TV | اصیل | 576p | Worldwide |
 | Assirat TV | شبکه الصراط | 1080p | Worldwide |
 | Habib TV | شبکه حبیب | 720p | Worldwide |
-| Hadi TV | شبکه هادی | 1080p | Worldwide |
+| Hadi TV | شبکه هادی | 720p | Worldwide |
 | Imam Hussein TV 1 | امام حسین ۱ | 1080p | Worldwide |
 | Imam Hussein TV 6 | امام حسین ۶ | 1080p | Worldwide |
 | Labbayk TV | شبکه لبیک | 720p | Worldwide |
@@ -301,6 +302,6 @@ This catalogue contains 199 channels in 13 categories. The playlist links are ge
 | Erfan Halgheh TV | عرفان حلقه | 480p | Worldwide |
 | Ganj-e Hozour | گنج حضور | 1080p | Worldwide |
 | Iran Jewish TV | یهودیان ایرانی | 720p | Worldwide |
-| Wise Human TV | انسان عاقل | 1080p | Rechecking |
+| Wise Human TV | انسان عاقل | 1080p | Worldwide |
 
 </details>
