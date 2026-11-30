@@ -3,7 +3,7 @@
 This catalogue contains 200 channels in 13 categories. The playlist links are generated from the same published channel data.
 
 <details>
-<summary><b>IRIB National Networks</b> &nbsp; 23 channels</summary>
+<summary><b>IRIB National Networks</b> &nbsp; 24 channels</summary>
 
 | Channel | Persian name | Quality | Available |
 |:--|:--|:--|:--|
@@ -12,6 +12,7 @@ This catalogue contains 200 channels in 13 categories. The playlist links are ge
 | IRIB TV3 | شبکه سه | 1082p | Worldwide |
 | IRIB TV4 | شبکه چهار | 576p | Worldwide |
 | IRIB TV5 (Tehran) | شبکه پنج (تهران) | 1080p | Worldwide |
+| Ara | شبکه آرا | 720p | Worldwide |
 | Golkhane | شبکه گلخانه | 720p | Worldwide |
 | iFilm | آی‌فیلم | 1080p | Worldwide |
 | IRIB Amoozesh | شبکه آموزش | 576p | Worldwide |
@@ -49,7 +50,7 @@ This catalogue contains 200 channels in 13 categories. The playlist links are ge
 | Eshragh | شبکه اشراق | Zanjan | 1080p | Worldwide |
 | Fars | شبکه فارس | Fars | 1080p | Worldwide |
 | Hamedan | شبکه همدان | Hamadan | 576p | Worldwide |
-| Hamoon | شبکه هامون | Sistan & Baluchestan | 1080p | Worldwide |
+| Hamoon | شبکه هامون | Sistan & Baluchestan | 576p | Worldwide |
 | Ilam | شبکه ایلام | Ilam | 576p | Worldwide |
 | Isfahan | شبکه اصفهان | Isfahan | 576p | Worldwide |
 | Jahanbin | شبکه جهان‌بین | Chaharmahal & Bakhtiari | 576p | Worldwide |
@@ -57,7 +58,7 @@ This catalogue contains 200 channels in 13 categories. The playlist links are ge
 | Khalij-e Fars | شبکه خلیج فارس | Hormozgan | 576p | Worldwide |
 | Khavaran | شبکه خاوران | South Khorasan | 576p | Worldwide |
 | Khorasan Razavi | شبکه خراسان رضوی | Khorasan Razavi | 1080p | Worldwide |
-| Khuzestan | شبکه خوزستان | Khuzestan | 1080p | Worldwide |
+| Khuzestan | شبکه خوزستان | Khuzestan | 576p | Worldwide |
 | Kish | شبکه کیش | Kish | 576p | Worldwide |
 | Kordestan | شبکه کردستان | Kurdistan | 576p | Worldwide |
 | Mahabad | شبکه مهاباد | Mahabad | 576p | Worldwide |
@@ -66,7 +67,7 @@ This catalogue contains 200 channels in 13 categories. The playlist links are ge
 | Qazvin | شبکه قزوین | Qazvin | 576p | Worldwide |
 | Sabalan | شبکه سبلان | Ardabil | 576p | Worldwide |
 | Sabz | شبکه سبز | Golestan | 576p | Worldwide |
-| Sahand | شبکه سهند | East Azerbaijan | 1080p | Worldwide |
+| Sahand | شبکه سهند | East Azerbaijan | 576p | Worldwide |
 | Semnan | شبکه سمنان | Semnan | 576p | Worldwide |
 | Tabarestan | شبکه تبرستان | Mazandaran | 576p | Worldwide |
 | West Azerbaijan | شبکه آذربایجان غربی | West Azerbaijan | 576p | Worldwide |
@@ -80,14 +81,14 @@ This catalogue contains 200 channels in 13 categories. The playlist links are ge
 
 | Channel | Persian name | Quality | Available |
 |:--|:--|:--|:--|
-| Al-Kawthar TV | شبکه الکوثر | 1080p | Worldwide |
+| Al-Kawthar TV | شبکه الکوثر | 576p | Worldwide |
 | HispanTV | هیسپان تی‌وی | 576p | Worldwide |
 | iFilm 2 | آی‌فیلم ۲ | 576p | Worldwide |
 | iFilm Arabic | آی‌فیلم عربی | 576p | Worldwide |
 | iFilm English | آی‌فیلم انگلیسی | 576p | Worldwide |
 | Iran Press | ایران پرس | 576p | Worldwide |
 | Palestine TV | شبکه فلسطین | 720p | Rechecking |
-| Press TV | پرس تی‌وی | 1080p | Worldwide |
+| Press TV | پرس تی‌وی | 720p | Worldwide |
 | Press TV French | پرس تی‌وی فرانسه | 1080p | Worldwide |
 | Sahar TV Azeri | سحر آذری | 576p | Iran only |
 | Sahar TV Balkan | سحر بالکان | 576p | Iran only |
@@ -105,16 +106,16 @@ This catalogue contains 200 channels in 13 categories. The playlist links are ge
 | Iran Independent | ایران ایندیپندنت | n/a | Worldwide |
 | ITN | آی‌تی‌ان | 576p | Worldwide |
 | Karoon TV | کارون | 576p | Worldwide |
-| Khatereh TV | خاطره | 1080p | Worldwide |
+| Khatereh TV | خاطره | 1080p | Rechecking |
 | MTC | ام‌تی‌سی | 720p | Worldwide |
 | Net TV | نت | n/a | Worldwide |
 | Novin TV | نوین | 720p | Worldwide |
 | Omid-e Iran | امید ایران | 480p | Worldwide |
 | Oxir TV | اکسیر | 576p | Worldwide |
-| Porchooneh TV | پرچونه | n/a | Worldwide |
+| Porchooneh TV | پرچونه | n/a | Rechecking |
 | Ravi TV | راوی | 720p | Worldwide |
 | Royal TV | رویال | 720p | Worldwide |
-| Tapesh Iran | تپش ایران | n/a | Rechecking |
+| Tapesh Iran | تپش ایران | 1080p | Worldwide |
 | Tapesh TV | تپش | 1080p | Worldwide |
 | Tin TV | تین | 720p | Worldwide |
 | YourTime TV | یورتایم | 576p | Worldwide |
@@ -225,11 +226,10 @@ This catalogue contains 200 channels in 13 categories. The playlist links are ge
 </details>
 
 <details>
-<summary><b>Satellite · Sports</b> &nbsp; 5 channels</summary>
+<summary><b>Satellite · Sports</b> &nbsp; 4 channels</summary>
 
 | Channel | Persian name | Quality | Available |
 |:--|:--|:--|:--|
-| GEM Sport | جم ورزش | 576p | Rechecking |
 | Persiana Fight | پرشیانا رزمی | 720p | Worldwide |
 | Telewebion Sport 1 | تلوبیون ورزشی ۱ | 1082p | Worldwide |
 | Telewebion Sport 2 | تلوبیون ورزشی ۲ | 1082p | Worldwide |
@@ -270,7 +270,7 @@ This catalogue contains 200 channels in 13 categories. The playlist links are ge
 | Payvand TV | شبکه پیوند | 720p | Worldwide |
 | Rasoulallah TV | شبکه رسول‌الله | 1080p | Worldwide |
 | Razavi TV | شبکه رضوی | 720p | Worldwide |
-| Velayat TV | شبکه ولایت | 720p | Worldwide |
+| Velayat TV | شبکه ولایت | 240p | Worldwide |
 | Velayat TV Network | شبکه ولایت (آمریکا) | 480p | Worldwide |
 
 </details>
@@ -286,7 +286,7 @@ This catalogue contains 200 channels in 13 categories. The playlist links are ge
 | ICnet 3 | آی‌سی‌نت ۳ | 720p | Worldwide |
 | Kalemeh TV | شبکه کلمه | 1080p | Worldwide |
 | LoveWorld Persia | لاو ورلد پرشیا | 720p | Worldwide |
-| Mohabat TV | شبکه محبت | 480p | Worldwide |
+| Mohabat TV | شبکه محبت | 1080p | Worldwide |
 | Omid Javedan | امید جاودان | 720p | Worldwide |
 | SAT-7 Pars | ست سون پارس | 576p | Worldwide |
 | Shabakeh 7 | شبکه ۷ | 480p | Worldwide |
@@ -302,6 +302,6 @@ This catalogue contains 200 channels in 13 categories. The playlist links are ge
 | Erfan Halgheh TV | عرفان حلقه | 480p | Worldwide |
 | Ganj-e Hozour | گنج حضور | 1080p | Worldwide |
 | Iran Jewish TV | یهودیان ایرانی | 720p | Worldwide |
-| Wise Human TV | انسان عاقل | 1080p | Worldwide |
+| Wise Human TV | انسان عاقل | 1080p | Rechecking |
 
 </details>
