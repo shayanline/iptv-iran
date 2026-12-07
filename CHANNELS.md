@@ -1,6 +1,6 @@
 # Channel catalogue
 
-This catalogue contains 200 channels in 13 categories. The playlist links are generated from the same published channel data.
+This catalogue contains 203 channels in 13 categories. The playlist links are generated from the same published channel data.
 
 <details>
 <summary><b>IRIB National Networks</b> &nbsp; 24 channels</summary>
@@ -39,7 +39,7 @@ This catalogue contains 200 channels in 13 categories. The playlist links are ge
 
 | Channel | Persian name | Province | Quality | Available |
 |:--|:--|:--|:--|:--|
-| Abadan | شبکه آبادان | Abadan | 1080p | Worldwide |
+| Abadan | شبکه آبادان | Abadan | 576p | Worldwide |
 | Aflak | شبکه افلاک | Lorestan | 576p | Worldwide |
 | Aftab | شبکه آفتاب | Markazi | 1080p | Worldwide |
 | Alborz | شبکه البرز | Alborz | 1080p | Worldwide |
@@ -54,7 +54,7 @@ This catalogue contains 200 channels in 13 categories. The playlist links are ge
 | Ilam | شبکه ایلام | Ilam | 576p | Worldwide |
 | Isfahan | شبکه اصفهان | Isfahan | 576p | Worldwide |
 | Jahanbin | شبکه جهان‌بین | Chaharmahal & Bakhtiari | 576p | Worldwide |
-| Kerman | شبکه کرمان | Kerman | 1080p | Worldwide |
+| Kerman | شبکه کرمان | Kerman | 576p | Worldwide |
 | Khalij-e Fars | شبکه خلیج فارس | Hormozgan | 576p | Worldwide |
 | Khavaran | شبکه خاوران | South Khorasan | 576p | Worldwide |
 | Khorasan Razavi | شبکه خراسان رضوی | Khorasan Razavi | 1080p | Worldwide |
@@ -77,10 +77,11 @@ This catalogue contains 200 channels in 13 categories. The playlist links are ge
 </details>
 
 <details>
-<summary><b>IRIB International Services</b> &nbsp; 13 channels</summary>
+<summary><b>IRIB International Services</b> &nbsp; 14 channels</summary>
 
 | Channel | Persian name | Quality | Available |
 |:--|:--|:--|:--|
+| Al Alam | العالم | 576p | Worldwide |
 | Al-Kawthar TV | شبکه الکوثر | 576p | Worldwide |
 | HispanTV | هیسپان تی‌وی | 576p | Worldwide |
 | iFilm 2 | آی‌فیلم ۲ | 576p | Worldwide |
@@ -112,13 +113,13 @@ This catalogue contains 200 channels in 13 categories. The playlist links are ge
 | Novin TV | نوین | 720p | Worldwide |
 | Omid-e Iran | امید ایران | 480p | Worldwide |
 | Oxir TV | اکسیر | 576p | Worldwide |
-| Porchooneh TV | پرچونه | n/a | Rechecking |
+| Porchooneh TV | پرچونه | n/a | Worldwide |
 | Ravi TV | راوی | 720p | Worldwide |
 | Royal TV | رویال | 720p | Worldwide |
 | Tapesh Iran | تپش ایران | 1080p | Worldwide |
 | Tapesh TV | تپش | 1080p | Worldwide |
 | Tin TV | تین | 720p | Worldwide |
-| YourTime TV | یورتایم | 576p | Worldwide |
+| YourTime TV | یورتایم | 1080p | Worldwide |
 
 </details>
 
@@ -132,11 +133,11 @@ This catalogue contains 200 channels in 13 categories. The playlist links are ge
 | 4U TV | فور یو | 576p | Worldwide |
 | Afra Film | افرا فیلم | 720p | Worldwide |
 | Arax TV | آراکس | 720p | Worldwide |
-| AVA Family | آوا فامیلی | 576p | Worldwide |
+| AVA Family | آوا فامیلی | 1080p | Worldwide |
 | AVA Series | آوا سریال | 576p | Worldwide |
 | Cafe Film | کافه فیلم | 720p | Worldwide |
 | Classic TV | کلاسیک | 720p | Worldwide |
-| FX 1 | اف‌ایکس ۱ | 576p | Worldwide |
+| FX 1 | اف‌ایکس ۱ | 576p | Rechecking |
 | Gold Star | گلد استار | 720p | Worldwide |
 | Grand Cinema | گرند سینما | 576p | Worldwide |
 | Maah TV | ماه | 576p | Worldwide |
@@ -209,7 +210,7 @@ This catalogue contains 200 channels in 13 categories. The playlist links are ge
 | Persiana SetMix | پرشیانا ست‌میکس | 1080p | Worldwide |
 | PMC | پی‌ام‌سی | 576p | Worldwide |
 | PMC Royale | پی‌ام‌سی رویال | 576p | Worldwide |
-| Radio Javan | رادیو جوان | 480p | Worldwide |
+| Radio Javan | رادیو جوان | 1080p | Worldwide |
 | Sun Music | سان موزیک | n/a | Worldwide |
 | T2 TV | تی۲ | 576p | Worldwide |
 
@@ -238,7 +239,7 @@ This catalogue contains 200 channels in 13 categories. The playlist links are ge
 </details>
 
 <details>
-<summary><b>Satellite · Factual, Culture & Lifestyle</b> &nbsp; 5 channels</summary>
+<summary><b>Satellite · Factual, Culture & Lifestyle</b> &nbsp; 6 channels</summary>
 
 | Channel | Persian name | Quality | Available |
 |:--|:--|:--|:--|
@@ -247,6 +248,7 @@ This catalogue contains 200 channels in 13 categories. The playlist links are ge
 | Persiana Podcast | پرشیانا پادکست | 720p | Worldwide |
 | Persiana Travel | پرشیانا سفر | 720p | Worldwide |
 | Persiana Voyage | پرشیانا سیاحت | 720p | Worldwide |
+| TM TV | تی‌ام | 480p | Worldwide |
 
 </details>
 
@@ -260,7 +262,7 @@ This catalogue contains 200 channels in 13 categories. The playlist links are ge
 | Asil TV | اصیل | 576p | Worldwide |
 | Assirat TV | شبکه الصراط | 1080p | Worldwide |
 | Habib TV | شبکه حبیب | 720p | Worldwide |
-| Hadi TV | شبکه هادی | 720p | Worldwide |
+| Hadi TV | شبکه هادی | 576p | Worldwide |
 | Imam Hussein TV 1 | امام حسین ۱ | 1080p | Worldwide |
 | Imam Hussein TV 6 | امام حسین ۶ | 1080p | Worldwide |
 | Labbayk TV | شبکه لبیک | 720p | Worldwide |
@@ -270,13 +272,13 @@ This catalogue contains 200 channels in 13 categories. The playlist links are ge
 | Payvand TV | شبکه پیوند | 720p | Worldwide |
 | Rasoulallah TV | شبکه رسول‌الله | 1080p | Worldwide |
 | Razavi TV | شبکه رضوی | 720p | Worldwide |
-| Velayat TV | شبکه ولایت | 240p | Worldwide |
+| Velayat TV | شبکه ولایت | 576p | Rechecking |
 | Velayat TV Network | شبکه ولایت (آمریکا) | 480p | Worldwide |
 
 </details>
 
 <details>
-<summary><b>Religious · Christian</b> &nbsp; 11 channels</summary>
+<summary><b>Religious · Christian</b> &nbsp; 12 channels</summary>
 
 | Channel | Persian name | Quality | Available |
 |:--|:--|:--|:--|
@@ -288,6 +290,7 @@ This catalogue contains 200 channels in 13 categories. The playlist links are ge
 | LoveWorld Persia | لاو ورلد پرشیا | 720p | Worldwide |
 | Mohabat TV | شبکه محبت | 1080p | Worldwide |
 | Omid Javedan | امید جاودان | 720p | Worldwide |
+| Rahe Nejat TV | راه نجات | 480p | Worldwide |
 | SAT-7 Pars | ست سون پارس | 576p | Worldwide |
 | Shabakeh 7 | شبکه ۷ | 480p | Worldwide |
 | TBN Nejat TV | شبکه نجات | 576p | Worldwide |
@@ -302,6 +305,6 @@ This catalogue contains 200 channels in 13 categories. The playlist links are ge
 | Erfan Halgheh TV | عرفان حلقه | 480p | Worldwide |
 | Ganj-e Hozour | گنج حضور | 1080p | Worldwide |
 | Iran Jewish TV | یهودیان ایرانی | 720p | Worldwide |
-| Wise Human TV | انسان عاقل | 1080p | Rechecking |
+| Wise Human TV | انسان عاقل | 1080p | Worldwide |
 
 </details>

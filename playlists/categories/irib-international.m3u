@@ -1,6 +1,8 @@
 #EXTM3U
 # IRIB International Services only.
-# generated 2026-11-30 15:17 UTC by shayanline/iptv-iran
+# generated 2026-12-07 15:07 UTC by shayanline/iptv-iran
+#EXTINF:-1 tvg-id="AlAlam.ir" tvg-name="Al Alam" tvg-logo="https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/AlAlam.ir.png" group-title="IRIB International Services | شبکه‌های برون‌مرزی" tvg-language="ara" tvg-quality="SD",Al Alam | العالم
+https://live2.alalam.ir/live/Alalam/index.m3u8
 #EXTINF:-1 tvg-id="AlKawtharTV.ir" tvg-name="Al-Kawthar TV" tvg-logo="https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/AlKawtharTV.ir.png" group-title="IRIB International Services | شبکه‌های برون‌مرزی" tvg-language="ara" tvg-quality="SD",Al-Kawthar TV | شبکه الکوثر
 https://live-aburayhan1111.telewebion.ir/na/kawthar/live/576p/index.m3u8
 #EXTINF:-1 tvg-id="HispanTV.ir" tvg-name="HispanTV" tvg-logo="https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/HispanTV.ir.jpg" group-title="IRIB International Services | شبکه‌های برون‌مرزی" tvg-language="spa" tvg-quality="SD",HispanTV | هیسپان تی‌وی
@@ -18,7 +20,7 @@ https://ncdn.telewebion.ir/palestine/live/playlist.m3u8
 #EXTINF:-1 tvg-id="PressTV.ir" tvg-name="Press TV" tvg-logo="https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/PressTV.ir.png" group-title="IRIB International Services | شبکه‌های برون‌مرزی" tvg-language="eng" tvg-quality="HD",Press TV | پرس تی‌وی
 https://live.presstv.co.uk/hls/presstv.m3u8
 #EXTINF:-1 tvg-id="PressTVFrench.ir" tvg-name="Press TV French" tvg-logo="https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/PressTVFrench.ir.png" group-title="IRIB International Services | شبکه‌های برون‌مرزی" tvg-language="fra" tvg-quality="FHD",Press TV French | پرس تی‌وی فرانسه
-https://live4.presstv.ir/live/mp4:presstvfr/playlist.m3u8
+https://live4.presstv.ir/live/smil:presstvfr.smil/chunklist_w2004229472_b360000.m3u8
 #EXTINF:-1 tvg-id="SaharAzeri.ir" tvg-name="Sahar TV Azeri" tvg-logo="https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/SaharAzeri.ir.png" group-title="IRIB International Services | شبکه‌های برون‌مرزی" tvg-language="aze" tvg-quality="SD",Sahar TV Azeri | سحر آذری [IR]
 https://s1-cloud.irib.ir/securelive3/saharazarsd/saharazarsd.m3u8
 #EXTINF:-1 tvg-id="SaharBalkan.ir" tvg-name="Sahar TV Balkan" tvg-logo="https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/SaharBalkan.ir.png" group-title="IRIB International Services | شبکه‌های برون‌مرزی" tvg-language="bos" tvg-quality="SD",Sahar TV Balkan | سحر بالکان [IR]
