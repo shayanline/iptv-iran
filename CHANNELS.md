@@ -1,6 +1,6 @@
 # Channel catalogue
 
-This catalogue contains 203 channels in 13 categories. The playlist links are generated from the same published channel data.
+This catalogue contains 202 channels in 13 categories. The playlist links are generated from the same published channel data.
 
 <details>
 <summary><b>IRIB National Networks</b> &nbsp; 24 channels</summary>
@@ -27,7 +27,7 @@ This catalogue contains 203 channels in 13 categories. The playlist links are ge
 | IRIB Tamasha | شبکه تماشا | 1080p | Worldwide |
 | IRIB TV1 + | شبکه یک پلاس | 1080p | Worldwide |
 | IRIB UHD | شبکه فراگیر (UHD) | 1440p | Worldwide |
-| IRIB Varzesh | شبکه ورزش | 1082p | Worldwide |
+| IRIB Varzesh | شبکه ورزش | 1082p | Iran only |
 | IRINN | شبکه خبر | 576p | Worldwide |
 | IRINN 2 | شبکه خبر ۲ | 1080p | Worldwide |
 | Roya | شبکه رویا | 720p | Worldwide |
@@ -41,8 +41,8 @@ This catalogue contains 203 channels in 13 categories. The playlist links are ge
 |:--|:--|:--|:--|:--|
 | Abadan | شبکه آبادان | Abadan | 576p | Worldwide |
 | Aflak | شبکه افلاک | Lorestan | 576p | Worldwide |
-| Aftab | شبکه آفتاب | Markazi | 1080p | Worldwide |
-| Alborz | شبکه البرز | Alborz | 1080p | Worldwide |
+| Aftab | شبکه آفتاب | Markazi | 576p | Worldwide |
+| Alborz | شبکه البرز | Alborz | 576p | Worldwide |
 | Atrak | شبکه اترک | North Khorasan | 576p | Worldwide |
 | Baran | شبکه باران | Gilan | 1080p | Worldwide |
 | Bushehr | شبکه بوشهر | Bushehr | 576p | Worldwide |
@@ -89,7 +89,7 @@ This catalogue contains 203 channels in 13 categories. The playlist links are ge
 | iFilm English | آی‌فیلم انگلیسی | 576p | Worldwide |
 | Iran Press | ایران پرس | 576p | Worldwide |
 | Palestine TV | شبکه فلسطین | 720p | Rechecking |
-| Press TV | پرس تی‌وی | 720p | Worldwide |
+| Press TV | پرس تی‌وی | 576p | Worldwide |
 | Press TV French | پرس تی‌وی فرانسه | 1080p | Worldwide |
 | Sahar TV Azeri | سحر آذری | 576p | Iran only |
 | Sahar TV Balkan | سحر بالکان | 576p | Iran only |
@@ -115,7 +115,7 @@ This catalogue contains 203 channels in 13 categories. The playlist links are ge
 | Oxir TV | اکسیر | 576p | Worldwide |
 | Porchooneh TV | پرچونه | n/a | Worldwide |
 | Ravi TV | راوی | 720p | Worldwide |
-| Royal TV | رویال | 720p | Worldwide |
+| Royal TV | رویال | 720p | Rechecking |
 | Tapesh Iran | تپش ایران | 1080p | Worldwide |
 | Tapesh TV | تپش | 1080p | Worldwide |
 | Tin TV | تین | 720p | Worldwide |
@@ -208,7 +208,7 @@ This catalogue contains 203 channels in 13 categories. The playlist links are ge
 | Persiana Nostalgia | پرشیانا نوستالژی | 576p | Worldwide |
 | Persiana Rap | پرشیانا رپ | 576p | Worldwide |
 | Persiana SetMix | پرشیانا ست‌میکس | 1080p | Worldwide |
-| PMC | پی‌ام‌سی | 576p | Worldwide |
+| PMC | پی‌ام‌سی | 1080p | Worldwide |
 | PMC Royale | پی‌ام‌سی رویال | 576p | Worldwide |
 | Radio Javan | رادیو جوان | 1080p | Worldwide |
 | Sun Music | سان موزیک | n/a | Worldwide |
@@ -253,7 +253,7 @@ This catalogue contains 203 channels in 13 categories. The playlist links are ge
 </details>
 
 <details>
-<summary><b>Religious · Islamic</b> &nbsp; 17 channels</summary>
+<summary><b>Religious · Islamic</b> &nbsp; 16 channels</summary>
 
 | Channel | Persian name | Quality | Available |
 |:--|:--|:--|:--|
@@ -262,14 +262,13 @@ This catalogue contains 203 channels in 13 categories. The playlist links are ge
 | Asil TV | اصیل | 576p | Worldwide |
 | Assirat TV | شبکه الصراط | 1080p | Worldwide |
 | Habib TV | شبکه حبیب | 720p | Worldwide |
-| Hadi TV | شبکه هادی | 576p | Worldwide |
-| Imam Hussein TV 1 | امام حسین ۱ | 1080p | Worldwide |
+| Hadi TV | شبکه هادی | 480p | Worldwide |
 | Imam Hussein TV 6 | امام حسین ۶ | 1080p | Worldwide |
 | Labbayk TV | شبکه لبیک | 720p | Worldwide |
 | Marjaeyat TV Persian | شبکه مرجعیت | 1080p | Worldwide |
 | Nour TV | شبکه نور (امارات) | 576p | Worldwide |
 | Payam-e Aramesh | پیام آرامش | 480p | Worldwide |
-| Payvand TV | شبکه پیوند | 720p | Worldwide |
+| Payvand TV | شبکه پیوند | 576p | Rechecking |
 | Rasoulallah TV | شبکه رسول‌الله | 1080p | Worldwide |
 | Razavi TV | شبکه رضوی | 720p | Worldwide |
 | Velayat TV | شبکه ولایت | 576p | Rechecking |
