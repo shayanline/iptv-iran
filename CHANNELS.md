@@ -1,9 +1,9 @@
 # Channel catalogue
 
-This catalogue contains 202 channels in 13 categories. The playlist links are generated from the same published channel data.
+This catalogue contains 203 channels in 13 categories. The playlist links are generated from the same published channel data.
 
 <details>
-<summary><b>IRIB National Networks</b> &nbsp; 24 channels</summary>
+<summary><b>IRIB National Networks</b> &nbsp; 25 channels</summary>
 
 | Channel | Persian name | Quality | Available |
 |:--|:--|:--|:--|
@@ -13,6 +13,7 @@ This catalogue contains 202 channels in 13 categories. The playlist links are ge
 | IRIB TV4 | شبکه چهار | 576p | Worldwide |
 | IRIB TV5 (Tehran) | شبکه پنج (تهران) | 1080p | Worldwide |
 | Ara | شبکه آرا | 720p | Worldwide |
+| Energy | شبکه انرژی | 1080p | Worldwide |
 | Golkhane | شبکه گلخانه | 720p | Worldwide |
 | iFilm | آی‌فیلم | 1080p | Worldwide |
 | IRIB Amoozesh | شبکه آموزش | 576p | Worldwide |
@@ -27,7 +28,7 @@ This catalogue contains 202 channels in 13 categories. The playlist links are ge
 | IRIB Tamasha | شبکه تماشا | 1080p | Worldwide |
 | IRIB TV1 + | شبکه یک پلاس | 1080p | Worldwide |
 | IRIB UHD | شبکه فراگیر (UHD) | 1440p | Worldwide |
-| IRIB Varzesh | شبکه ورزش | 1082p | Iran only |
+| IRIB Varzesh | شبکه ورزش | 1082p | Worldwide |
 | IRINN | شبکه خبر | 576p | Worldwide |
 | IRINN 2 | شبکه خبر ۲ | 1080p | Worldwide |
 | Roya | شبکه رویا | 720p | Worldwide |
@@ -89,7 +90,7 @@ This catalogue contains 202 channels in 13 categories. The playlist links are ge
 | iFilm English | آی‌فیلم انگلیسی | 576p | Worldwide |
 | Iran Press | ایران پرس | 576p | Worldwide |
 | Palestine TV | شبکه فلسطین | 720p | Rechecking |
-| Press TV | پرس تی‌وی | 576p | Worldwide |
+| Press TV | پرس تی‌وی | 720p | Worldwide |
 | Press TV French | پرس تی‌وی فرانسه | 1080p | Worldwide |
 | Sahar TV Azeri | سحر آذری | 576p | Iran only |
 | Sahar TV Balkan | سحر بالکان | 576p | Iran only |
@@ -268,10 +269,10 @@ This catalogue contains 202 channels in 13 categories. The playlist links are ge
 | Marjaeyat TV Persian | شبکه مرجعیت | 1080p | Worldwide |
 | Nour TV | شبکه نور (امارات) | 576p | Worldwide |
 | Payam-e Aramesh | پیام آرامش | 480p | Worldwide |
-| Payvand TV | شبکه پیوند | 576p | Rechecking |
+| Payvand TV | شبکه پیوند | 720p | Worldwide |
 | Rasoulallah TV | شبکه رسول‌الله | 1080p | Worldwide |
 | Razavi TV | شبکه رضوی | 720p | Worldwide |
-| Velayat TV | شبکه ولایت | 576p | Rechecking |
+| Velayat TV | شبکه ولایت | 720p | Worldwide |
 | Velayat TV Network | شبکه ولایت (آمریکا) | 480p | Worldwide |
 
 </details>
@@ -287,7 +288,7 @@ This catalogue contains 202 channels in 13 categories. The playlist links are ge
 | ICnet 3 | آی‌سی‌نت ۳ | 720p | Worldwide |
 | Kalemeh TV | شبکه کلمه | 1080p | Worldwide |
 | LoveWorld Persia | لاو ورلد پرشیا | 720p | Worldwide |
-| Mohabat TV | شبکه محبت | 1080p | Worldwide |
+| Mohabat TV | شبکه محبت | 480p | Worldwide |
 | Omid Javedan | امید جاودان | 720p | Worldwide |
 | Rahe Nejat TV | راه نجات | 480p | Worldwide |
 | SAT-7 Pars | ست سون پارس | 576p | Worldwide |
@@ -304,6 +305,6 @@ This catalogue contains 202 channels in 13 categories. The playlist links are ge
 | Erfan Halgheh TV | عرفان حلقه | 480p | Worldwide |
 | Ganj-e Hozour | گنج حضور | 1080p | Worldwide |
 | Iran Jewish TV | یهودیان ایرانی | 720p | Worldwide |
-| Wise Human TV | انسان عاقل | 1080p | Worldwide |
+| Wise Human TV | انسان عاقل | 1080p | Rechecking |
 
 </details>
